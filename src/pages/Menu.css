@@ -1,0 +1,103 @@
+.menu-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.menu-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.page-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--green-light);
+  margin-bottom: 0.5rem;
+}
+
+.menu-header h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: var(--brown);
+}
+
+.menu-sub {
+  color: var(--text-mid);
+  font-weight: 300;
+  margin-top: 0.5rem;
+}
+
+.menu-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--sand-light);
+  padding-bottom: 1rem;
+}
+
+.menu-tab {
+  background: none;
+  border: 1px solid var(--sand);
+  color: var(--text-mid);
+  padding: 0.5rem 1.25rem;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.menu-tab:hover { border-color: var(--green); color: var(--green); }
+.menu-tab-active {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--white);
+  font-weight: 500;
+}
+
+.menu-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px dashed var(--sand-light);
+  transition: background 0.15s;
+}
+
+.menu-item-info h3 {
+  font-size: 1.25rem;
+  color: var(--brown);
+  margin-bottom: 0.3rem;
+}
+.menu-item-info p {
+  font-size: 13px;
+  color: var(--text-light);
+  font-weight: 300;
+  max-width: 480px;
+}
+
+.menu-item-price {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.menu-note {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 12px;
+  color: var(--text-light);
+  font-style: italic;
+}
